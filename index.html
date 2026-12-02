@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b58b8">
+  <title>Smart Wallet | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Smart Wallet home">
+        <span class="brand-mark">SW</span><span>Smart Wallet</span>
+      </a>
+      <div class="top-actions">
+        <a class="telegram-mini" href="https://t.me/+rv3TBLshf6pkMTJl" target="_blank" rel="noopener">Telegram ↗</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">SMART WALLET • MEMBER DASHBOARD</span>
+          <h1>Manage your orders.<br><em>Stay in control.</em></h1>
+          <p>View sample order information, track activity and access the community from one simple dashboard.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="https://h5.sw-smart1.top?invite=S4EBYJAX" target="_blank" rel="noopener">Open Game ↗</a>
+            <a class="btn btn-outline" href="https://t.me/+rv3TBLshf6pkMTJl" target="_blank" rel="noopener">Join Telegram</a>
+          </div>
+          <p class="small-note">Illustrative interface only. Returns, commissions and withdrawals are not guaranteed.</p>
+        </div>
+        <div class="hero-art" aria-label="Smart Wallet promotional panel">
+          <div class="art-top"><span>SMART WALLET</span><span class="live-dot">● ONLINE</span></div>
+          <div class="art-big">FAST<br><b>ACCESS</b></div>
+          <div class="art-grid">
+            <div><strong>ORDER</strong><span>Activity overview</span></div>
+            <div><strong>TEAM</strong><span>Member network</span></div>
+            <div><strong>SUPPORT</strong><span>Community help</span></div>
+            <div><strong>RATES</strong><span>USDT &amp; INR reference</span></div>
+          </div>
+          <div class="art-ribbon">SMART • SIMPLE • TRANSPARENT</div>
+        </div>
+      </section>
+
+      <section class="notice">
+        <span class="notice-icon">✦</span>
+        <div><strong>News & Rules</strong><p>Read the platform information and verify all terms before participating.</p></div>
+        <button class="arrow-btn" id="rulesBtn" aria-label="Read notice">›</button>
+      </section>
+
+      <section class="section-head">
+        <div><span class="eyebrow">OVERVIEW</span><h2>My Dashboard</h2></div>
+        <span class="demo-tag">DEMO DATA</span>
+      </section>
+
+      <section class="stats-card">
+        <div class="tabs" role="tablist" aria-label="Statistics period">
+          <button class="tab active" data-period="Today">Today</button>
+          <button class="tab" data-period="Yesterday">Yesterday</button>
+          <button class="tab" data-period="Total">Total</button>
+        </div>
+        <div class="stat-grid">
+          <article class="stat-tile"><span class="stat-label">Order INR</span><strong id="orderValue">₹2,260</strong><small>Sample order volume</small></article>
+          <article class="stat-tile"><span class="stat-label">Order USDT</span><strong class="green" id="usdtValue">0 USDT</strong><small>Sample order volume</small></article>
+          <article class="stat-tile"><span class="stat-label">Orders completed</span><strong id="completedValue">12</strong><small>Illustrative count</small></article>
+        </div>
+      </section>
+
+      <section class="rate-row">
+        <div><span class="eyebrow">MARKET REFERENCE</span><h2>USDT <span class="muted">to INR</span></h2></div>
+        <div class="rate-card"><span>Example rate</span><strong>₹108</strong><small>Not a live quote</small></div>
+        <div class="rate-card"><span>Reference rate</span><strong>₹97</strong><small>Illustrative only</small></div>
+      </section>
+
+      <section class="section-head order-heading">
+        <div><span class="eyebrow">ORDER CENTRE</span><h2>Available INR Orders</h2></div>
+        <button class="btn btn-blue" id="viewAllBtn">View all</button>
+      </section>
+
+      <section class="filter-bar">
+        <button class="sort-btn" id="sortBtn">Amount: Low to High ⇅</button>
+        <label class="search-box"><span>₹</span><input id="searchInput" type="number" min="0" placeholder="Search min amount"></label>
+        <button class="btn btn-blue" id="searchBtn">Search</button>
+      </section>
+      <section class="order-list" id="orderList" aria-live="polite"></section>
+
+      <section class="commission-panel">
+        <div><span class="eyebrow">REWARD INFORMATION</span><h2>Order commission</h2><p>Example reward figures are displayed for interface preview only and are not an earnings promise.</p></div>
+        <div class="commission-number">6% <span>+ ₹8</span></div>
+      </section>
+
+      <section class="bottom-cta">
+        <div><h2>Need help or updates?</h2><p>Visit the Telegram community for information.</p></div>
+        <a class="btn btn-gold" href="https://t.me/+rv3TBLshf6pkMTJl" target="_blank" rel="noopener">Open Telegram ↗</a>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-page="Home"><span>⌂</span>Home</button>
+      <button class="nav-item" data-page="Order"><span>▤</span>Order</button>
+      <a class="nav-add" href="https://h5.sw-smart1.top?invite=S4EBYJAX" target="_blank" rel="noopener" aria-label="Open game">+</a>
+      <button class="nav-item" data-page="Team"><span>♧</span>Team</button>
+      <button class="nav-item" data-page="Support"><span>?</span>Support</button>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer class="site-footer">© <span id="year"></span> Smart Wallet UI • Demo website</footer>
+  <script src="app.js"></script>
+</body>
+</html>
