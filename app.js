@@ -56,12 +56,6 @@ function searchOrders(){
 $("searchBtn").addEventListener("click",searchOrders);
 $("searchInput").addEventListener("keydown",e=>{if(e.key==="Enter")searchOrders();});
 $("viewAllBtn").addEventListener("click",()=>{ $("searchInput").value="";renderOrders(orders);});
-document.querySelectorAll(".tab").forEach(tab=>tab.addEventListener("click",()=>{
-  document.querySelectorAll(".tab").forEach(t=>t.classList.remove("active"));tab.classList.add("active");
-  const period=tab.dataset.period;
-  const values={Today:["₹2,260","0 USDT","12"],Yesterday:["₹1,840","0 USDT","9"],Total:["₹18,420","0 USDT","86"]};
-  $("orderValue").textContent=values[period][0];$("usdtValue").textContent=values[period][1];$("completedValue").textContent=values[period][2];
-}));
 document.querySelectorAll(".nav-item").forEach(btn=>btn.addEventListener("click",()=>{
   document.querySelectorAll(".nav-item").forEach(x=>x.classList.remove("active"));btn.classList.add("active");
   const page=btn.dataset.page;
